@@ -16,7 +16,7 @@
 
             double originalPrice = 1000;
 
-            // passing methods one by one
+     
             Console.WriteLine("Festival Discount Final Price: " +
                 CustomDelegate.CalculateFinalPrice(originalPrice, CustomDelegate.FestivalDiscount));
 
@@ -27,7 +27,7 @@
                 CustomDelegate.CalculateFinalPrice(originalPrice, CustomDelegate.NoDiscount));
 
 
-            // using lambda for 30% discount
+       
             Console.WriteLine("\nLambda 30% Discount Final Price: " +
                 CustomDelegate.CalculateFinalPrice(originalPrice, price => price - (price * 0.30)));
 
