@@ -1,0 +1,14 @@
+D:\dotnet\workshop\Workshop6\task1\obj\Debug\net9.0\task1.GeneratedMSBuildEditorConfig.editorconfig
+D:\dotnet\workshop\Workshop6\task1\obj\Debug\net9.0\task1.AssemblyInfoInputs.cache
+D:\dotnet\workshop\Workshop6\task1\obj\Debug\net9.0\task1.AssemblyInfo.cs
+D:\dotnet\workshop\Workshop6\task1\obj\Debug\net9.0\task1.csproj.CoreCompileInputs.cache
+D:\dotnet\workshop\Workshop6\task1\bin\Debug\net9.0\task1.exe
+D:\dotnet\workshop\Workshop6\task1\bin\Debug\net9.0\task1.deps.json
+D:\dotnet\workshop\Workshop6\task1\bin\Debug\net9.0\task1.runtimeconfig.json
+D:\dotnet\workshop\Workshop6\task1\bin\Debug\net9.0\task1.dll
+D:\dotnet\workshop\Workshop6\task1\bin\Debug\net9.0\task1.pdb
+D:\dotnet\workshop\Workshop6\task1\obj\Debug\net9.0\task1.dll
+D:\dotnet\workshop\Workshop6\task1\obj\Debug\net9.0\refint\task1.dll
+D:\dotnet\workshop\Workshop6\task1\obj\Debug\net9.0\task1.pdb
+D:\dotnet\workshop\Workshop6\task1\obj\Debug\net9.0\task1.genruntimeconfig.cache
+D:\dotnet\workshop\Workshop6\task1\obj\Debug\net9.0\ref\task1.dll
